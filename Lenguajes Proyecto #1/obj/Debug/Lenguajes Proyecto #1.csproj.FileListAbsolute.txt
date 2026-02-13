@@ -1,0 +1,14 @@
+C:\Users\Acer\Desktop\4to Semestre 2025\Lenguajes Formales\Lenguajes Proyecto #1\Lenguajes Proyecto #1\bin\Debug\Lenguajes Proyecto #1.exe.config
+C:\Users\Acer\Desktop\4to Semestre 2025\Lenguajes Formales\Lenguajes Proyecto #1\Lenguajes Proyecto #1\bin\Debug\Lenguajes Proyecto #1.exe.manifest
+C:\Users\Acer\Desktop\4to Semestre 2025\Lenguajes Formales\Lenguajes Proyecto #1\Lenguajes Proyecto #1\bin\Debug\Lenguajes Proyecto #1.application
+C:\Users\Acer\Desktop\4to Semestre 2025\Lenguajes Formales\Lenguajes Proyecto #1\Lenguajes Proyecto #1\bin\Debug\Lenguajes Proyecto #1.exe
+C:\Users\Acer\Desktop\4to Semestre 2025\Lenguajes Formales\Lenguajes Proyecto #1\Lenguajes Proyecto #1\bin\Debug\Lenguajes Proyecto #1.pdb
+C:\Users\Acer\Desktop\4to Semestre 2025\Lenguajes Formales\Lenguajes Proyecto #1\Lenguajes Proyecto #1\obj\Debug\Lenguajes Proyecto #1.csproj.AssemblyReference.cache
+C:\Users\Acer\Desktop\4to Semestre 2025\Lenguajes Formales\Lenguajes Proyecto #1\Lenguajes Proyecto #1\obj\Debug\Lenguajes_Proyecto__1.Form1.resources
+C:\Users\Acer\Desktop\4to Semestre 2025\Lenguajes Formales\Lenguajes Proyecto #1\Lenguajes Proyecto #1\obj\Debug\Lenguajes_Proyecto__1.Properties.Resources.resources
+C:\Users\Acer\Desktop\4to Semestre 2025\Lenguajes Formales\Lenguajes Proyecto #1\Lenguajes Proyecto #1\obj\Debug\Lenguajes Proyecto #1.csproj.GenerateResource.cache
+C:\Users\Acer\Desktop\4to Semestre 2025\Lenguajes Formales\Lenguajes Proyecto #1\Lenguajes Proyecto #1\obj\Debug\Lenguajes Proyecto #1.csproj.CoreCompileInputs.cache
+C:\Users\Acer\Desktop\4to Semestre 2025\Lenguajes Formales\Lenguajes Proyecto #1\Lenguajes Proyecto #1\obj\Debug\Lenguajes Proyecto #1.exe.manifest
+C:\Users\Acer\Desktop\4to Semestre 2025\Lenguajes Formales\Lenguajes Proyecto #1\Lenguajes Proyecto #1\obj\Debug\Lenguajes Proyecto #1.application
+C:\Users\Acer\Desktop\4to Semestre 2025\Lenguajes Formales\Lenguajes Proyecto #1\Lenguajes Proyecto #1\obj\Debug\Lenguajes Proyecto #1.exe
+C:\Users\Acer\Desktop\4to Semestre 2025\Lenguajes Formales\Lenguajes Proyecto #1\Lenguajes Proyecto #1\obj\Debug\Lenguajes Proyecto #1.pdb
